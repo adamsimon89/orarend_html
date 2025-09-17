@@ -1,0 +1,31 @@
+caption{
+    font-size: large;
+    font-weight: bold;
+}
+th{
+    border: 5px solid peachpuff;
+    background-color: peachpuff;
+}
+
+
+
+
+
+
+table{
+    text-align: center;
+    margin: 0px auto;
+    border: 5px dashed lightgray;
+    background-color: lightgray;
+    
+}
+td{
+    border: 3px solid;
+    border-color: lightskyblue;
+    background-color: lightskyblue;
+
+}
+
+footer{
+    color: red;
+}
