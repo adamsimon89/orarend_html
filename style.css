@@ -1,6 +1,10 @@
 caption{
     font-size: large;
     font-weight: bold;
+     text-align: center;
+    margin: 0px auto;
+    border: 5px solid lightblue;
+    background-color: blanchedalmond;
 }
 th{
     border: 5px solid peachpuff;
@@ -19,7 +23,7 @@ table{
     background-color: lightgray;
     
 }
-td{
+tbody{
     border: 3px solid;
     border-color: lightskyblue;
     background-color: lightskyblue;
@@ -28,4 +32,9 @@ td{
 
 footer{
     color: red;
+}
+tfoot{
+    border: 2px solid;
+    border-color: aqua;
+    background-color: rgb(119, 185, 197);
 }
